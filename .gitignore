@@ -1,0 +1,5 @@
+# rs-cli-lab (amoreau-sh) local ignores
+target/
+.DS_Store
+*.swo
+.cache/
